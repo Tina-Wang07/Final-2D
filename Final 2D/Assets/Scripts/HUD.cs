@@ -46,17 +46,17 @@ public class HUD : MonoBehaviour
     {
         if (_commonText != null)
         {
-            _commonText.text = "common:" + commonPoints;
+            _commonText.text = "common: " + commonPoints;
         }
 
         if (_uncommonText != null)
         {
-            _uncommonText.text = "uncommon:" + uncommonPoints;
+            _uncommonText.text = "uncommon: " + uncommonPoints;
         }
 
         if (_rareText != null)
         {
-            _rareText.text = "rare:" + rarePoints;
+            _rareText.text = "rare: " + rarePoints;
         }
     }
 
