@@ -25,10 +25,10 @@ The game was quite interesting with nice responsive inputs. I also really like t
 
 ### Milestone 2
 #### Report 1
-TODO.
+I like the art style and the idea of a cat kicking different food items. But I found that I can walk out the wall, so I think you need to check your tile map.
 
 #### Report 2
-TODO.
+The game is pretty good! I like the walking movement!
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
