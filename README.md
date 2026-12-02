@@ -9,7 +9,8 @@ Another problem is setting the time and checklist. At first, checklist wasn't ap
 ### Milestone 2
 11.30 in class: I finished destroyed, sound effect, and explosion VFX. https://docs.google.com/drawings/d/1DJT0UwVPRoBatstTAxclinn38MQ8MLmVE7FdcHt02TI/edit?usp=sharing
 
-
+One problem was that the explosion animation kept playing over and over again. To fix this problem, I turned off Loop Time in the animation settings. Then, I used Time.deltaTime and Destroy() in TimedDestroy.cs to make the explosion effect disappear automatically after 0.85 seconds.
+When I was working on the scoring system, I used an enum to separate the items into three types and used a switch statement in GameController.cs to count each type of item. At first, I forgot to pass the _rarity parameter, so it caused an error. I checked the Console, found the problem, and fixed the code. Finally, I completed the score display, the Game Over screen, and the final score calculation. I also added background music, more items, and decorations to make the game more interesting.
 
 
 ## Playtesting Reports
