@@ -28,7 +28,7 @@ The game was quite interesting with nice responsive inputs. I also really like t
 I like the art style and the idea of a cat kicking different food items. But I found that I can walk out the wall, so I think you need to check your tile map.
 
 #### Report 2
-The game is pretty good! I like the walking movement!
+I really like your decorations! But when I press the "reload" button, I can no longer jump again, but all other buttons work fine. Another thing is that when I accidentally fly something away, that object will keep flying upwards and won't fall to the ground.
 
 ## Open-Source Assets
 - [Interior sprites](https://rcpstd.itch.io/interior-tileset-asset-pack-16x16)
